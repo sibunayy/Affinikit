@@ -1,0 +1,6 @@
+{
+  "name": "AffinityHub",
+  "description": "Visual design exploration and UI variations for AffinityHub, a free community asset hub for Affinity scripts, templates, mockups, brushes, and macros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
